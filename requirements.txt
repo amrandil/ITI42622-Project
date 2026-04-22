@@ -1,0 +1,11 @@
+git+https://github.com/amrandil/Distributed-Tsetlin-Machines.git@375e077084a3400b5d92b765fa0d8d6a23d45d1c
+gymnasium[classic-control]
+numpy
+matplotlib
+
+# Phase 4 — Neural Cellular Automata (Variengien et al. 2021)
+# SelfOrgControl uses old gym (not gymnasium) and TensorFlow.
+# gym must be pinned to <0.26 because gym.utils.seeding was removed in 0.26.
+git+https://github.com/aVariengien/self-organized-control.git#subdirectory=code
+tensorflow
+gym==0.25.2
