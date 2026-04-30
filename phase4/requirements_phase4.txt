@@ -15,16 +15,18 @@
 # USAGE
 # -----
 #   conda activate phase4_nca
-#   python phase4/run_phase4_1.py
-#   python phase4/run_phase4_2.py     # (1D NCA — to be implemented)
+#   python phase4/phase4_1/run_phase4_1.py
+#   python phase4/phase4_2/run_phase4_2.py
 #
-# NOTE: gym==0.25.2 is pinned because gym.utils.seeding was removed in 0.26.
+# NOTE: gym==0.25.2 (Phase 4.1) is pinned because gym.utils.seeding was removed in 0.26;
+#       gymnasium (Phase 4.2) is installed alongside.
 # NOTE: numpy<2.0 is required because gym 0.25.2 does not support NumPy 2.x.
 # NOTE: tensorflow-metal is intentionally excluded (1.2.0 is incompatible with TF 2.21).
 
 tensorflow
 gym==0.25.2
-"numpy<2.0"
+gymnasium
+numpy<2.0
 ipython
 matplotlib
 git+https://github.com/aVariengien/self-organized-control.git#subdirectory=code

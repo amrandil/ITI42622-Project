@@ -1,0 +1,12 @@
+{
+  "eval_samples": 200,
+  "eval_steps": 55,
+  "mean_mae": 1.7644476890563965,
+  "mean_rmse": 2.078240394592285,
+  "mean_r2": -2.603109090512167,
+  "mean_error_bias": -1.6867746114730835,
+  "head_gap_mean_abs": 0.09154973924160004,
+  "q_left_mae": 1.7634295225143433,
+  "q_right_mae": 1.7660000324249268,
+  "non_finite_predictions": false
+}

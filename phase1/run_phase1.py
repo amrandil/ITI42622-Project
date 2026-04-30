@@ -12,6 +12,7 @@ import os
 import numpy as np
 import gymnasium as gym
 import matplotlib.pyplot as plt
+from datetime import datetime
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
@@ -19,8 +20,10 @@ from env_utils import evaluate, plot_learning_curve, save_results, print_results
 from phase1.linear_policy import linear_policy, random_search_linear
 from phase1.boxes import Boxes
 
-RESULTS_DIR = os.path.join(os.path.dirname(__file__), "..", "results")
+_RUN_ID = datetime.now().strftime("run_%Y%m%d_%H%M%S")
+RESULTS_DIR = os.path.join(os.path.dirname(__file__), "results", _RUN_ID)
 os.makedirs(RESULTS_DIR, exist_ok=True)
+print(f"Saving results to: phase1/results/{_RUN_ID}/")
 
 results = {}
 
@@ -127,7 +130,7 @@ def run_boxes(env):
     print("CONTROLLER 2: BOXES (Michie & Chambers, 1968)")
     print("=" * 60)
 
-    boxes = Boxes(decay=0.99, flip_threshold=1.0, seed=0)
+    boxes = Boxes(decay=0.99, flip_threshold=3.0, min_life=5, seed=0)
     boxes_history = boxes.run_learning(env, n_episodes=500, verbose=True)
 
     b_mean, b_std = evaluate(boxes.policy_fn(), env, n_episodes=100)

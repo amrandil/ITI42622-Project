@@ -1,0 +1,15 @@
+Phase 4.1 Visualization Report
+================================
+
+Test summary (phase4_1_results.json):
+- mean_score: 34.675122267915974
+- std_score: 22.06216182107403
+- mean_duration: 34.78
+- std_duration: 22.166452129287627
+- nb_test_episodes: 100
+- best_model: /Users/amrkandil/github_repos/complex-system-modeling/ITI42622-Project/phase4/phase4_1/results/phase4_1/checkpoints/dqn_checkpoint_replay_80_score_116.8484_117.0_it.weights.h5
+
+Checkpoints found: 0
+- no checkpoint files found
+
+Training diagnostics: unavailable (no diagnostics json found)

@@ -1,0 +1,11 @@
+{
+  "eval_samples": 200,
+  "eval_steps": 55,
+  "mean_mae": NaN,
+  "mean_rmse": NaN,
+  "mean_r2": NaN,
+  "mean_error_bias": NaN,
+  "head_gap_mean_abs": NaN,
+  "q_left_mae": NaN,
+  "q_right_mae": NaN
+}

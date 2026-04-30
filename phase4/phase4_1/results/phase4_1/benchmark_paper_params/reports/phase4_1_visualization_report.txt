@@ -1,0 +1,18 @@
+Phase 4.1 Visualization Report
+================================
+
+Test summary (phase4_1_results.json):
+- mean_score: 181.93628727030554
+- std_score: 83.41353428685755
+- mean_duration: 212.84
+- std_duration: 105.71922436340516
+- nb_test_episodes: 100
+- best_model: /Users/amrkandil/github_repos/complex-system-modeling/ITI42622-Project/phase4/phase4_1/results/phase4_1/benchmark_paper_params/checkpoints/dqn_checkpoint_replay_1510_score_293.3215_401.0_it.weights.h5
+
+Checkpoints found: 10
+- best checkpoint (score tag): /Users/amrkandil/github_repos/complex-system-modeling/ITI42622-Project/phase4/phase4_1/results/phase4_1/benchmark_paper_params/checkpoints/dqn_checkpoint_replay_1510_score_293.3215_401.0_it.weights.h5
+- replay: 1510, score tag: 293.3215, it tag: 401.0
+
+Training diagnostics:
+- loss samples recorded: 24000
+- sampling stride for plots: 6

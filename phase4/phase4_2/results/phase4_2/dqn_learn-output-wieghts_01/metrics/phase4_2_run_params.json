@@ -1,0 +1,106 @@
+{
+  "timestamp": "2026-04-25T16:33:40",
+  "run_name": "dqn_learn-output-wieghts_01",
+  "run_dir": "/Users/amrkandil/github_repos/complex-system-modeling/ITI42622-Project/phase4/phase4_2/results/phase4_2/dqn_learn-output-wieghts_01",
+  "cli_args": {
+    "run_name": "dqn_learn-output-wieghts_01",
+    "episodes": 700,
+    "curriculum_only": false,
+    "force_curriculum": false,
+    "curriculum_batches": 4000,
+    "curriculum_mode": "local",
+    "curriculum_learning_rate": 0.001,
+    "curriculum_chunk_batches": 1000,
+    "curriculum_local_scale": 1.0,
+    "curriculum_gate_samples": 200,
+    "curriculum_gate_steps": 55,
+    "curriculum_min_r2": 0.95,
+    "curriculum_max_mae": 0.2,
+    "curriculum_max_head_gap": 0.2,
+    "curriculum_local_min_r2": 0.95,
+    "curriculum_local_max_mae": 0.2,
+    "allow_weak_curriculum": false,
+    "curriculum_weights_path": "/Users/amrkandil/github_repos/complex-system-modeling/ITI42622-Project/phase4/phase4_2/results/phase4_2/run_20260425_052441/weights/curriculum_weights.weights.h5",
+    "test_episodes": 100,
+    "train_start": 200
+  },
+  "fixed_hyperparameters": {
+    "curriculum": {
+      "batch_size": 16,
+      "grid_size": 264,
+      "channel_n": 6,
+      "ca_steps_per_sample": [
+        50,
+        60
+      ],
+      "replace_proba": 0.01,
+      "task_loss_w": 0.5,
+      "grid_pool_size": 100,
+      "repeat_input": 1,
+      "torus_boundaries": true,
+      "penalize_overflow": true,
+      "overflow_w": 100.0,
+      "use_hidden_inputs": true,
+      "perturb_io_pos": false,
+      "add_noise": false,
+      "damage": true
+    },
+    "dqn": {
+      "learning_rate_base": 0.005,
+      "learning_rate_schedule_boundaries": [
+        1000,
+        10000
+      ],
+      "learning_rate_schedule_values": [
+        0.005,
+        0.0005,
+        5e-06
+      ],
+      "epsilon_start": 1.0,
+      "epsilon_decay": 0.999,
+      "batch_size": 128,
+      "repeat_input": 1
+    },
+    "test": {
+      "batch_size": 1,
+      "damage": false,
+      "auto_reset": false,
+      "cyclic_boundary": false
+    }
+  },
+  "model_layout": {
+    "input_cells": [
+      0,
+      22,
+      44,
+      66,
+      88,
+      110,
+      132,
+      154,
+      176,
+      198,
+      220,
+      242
+    ],
+    "output_cells": [
+      11,
+      33,
+      55,
+      77,
+      99,
+      121,
+      143,
+      165,
+      187,
+      209,
+      231,
+      253
+    ],
+    "eulerian_path_len": 12
+  },
+  "curriculum_source": {
+    "mode": "reused",
+    "provided_path": "/Users/amrkandil/github_repos/complex-system-modeling/ITI42622-Project/phase4/phase4_2/results/phase4_2/run_20260425_052441/weights/curriculum_weights.weights.h5"
+  }
+}

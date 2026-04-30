@@ -1,0 +1,7 @@
+{
+  "mean_score": 21.359069984058138,
+  "std_score": 11.406204907544621,
+  "mean_duration": 21.43,
+  "std_duration": 11.467567309590994,
+  "best_weights": "/Users/amrkandil/github_repos/complex-system-modeling/ITI42622-Project/phase4/phase4_2/results/phase4_2/checkpoint_fix_01/checkpoints/dqn1d_replay_380_score_34.4781_42_it.weights.h5"
+}

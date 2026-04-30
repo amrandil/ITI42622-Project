@@ -3,9 +3,4 @@ gymnasium[classic-control]
 numpy
 matplotlib
 
-# Phase 4 — Neural Cellular Automata (Variengien et al. 2021)
-# SelfOrgControl uses old gym (not gymnasium) and TensorFlow.
-# gym must be pinned to <0.26 because gym.utils.seeding was removed in 0.26.
-git+https://github.com/aVariengien/self-organized-control.git#subdirectory=code
-tensorflow
-gym==0.25.2
+# Phase 4 uses a separate conda environment — see phase4/requirements_phase4.txt

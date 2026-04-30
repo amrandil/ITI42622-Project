@@ -1,0 +1,9 @@
+{
+  "mean_score": 24.01596694217001,
+  "std_score": 13.712224977622467,
+  "mean_duration": 24.12,
+  "std_duration": 13.898402785931912,
+  "best_model": "/Users/amrkandil/github_repos/complex-system-modeling/ITI42622-Project/phase4/phase4_1/results/phase4_1/rerun_01/checkpoints/dqn_checkpoint_replay_60_score_46.9699_47.0_it.weights.h5",
+  "nb_test_episodes": 100,
+  "run_dir": "/Users/amrkandil/github_repos/complex-system-modeling/ITI42622-Project/phase4/phase4_1/results/phase4_1/rerun_01"
+}

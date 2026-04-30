@@ -1,0 +1,110 @@
+{
+  "timestamp": "2026-04-27T04:40:16",
+  "run_dir": "/Users/amrkandil/github_repos/complex-system-modeling/ITI42622-Project/phase4/phase4_1/results/phase4_1/benchmark_paper_params",
+  "cli_args": {
+    "curriculum_only": false,
+    "episodes": 3000,
+    "force_curriculum": false,
+    "test_episodes": 100,
+    "run_name": "benchmark_paper_params",
+    "train_start": 1000,
+    "curriculum_weights_path": "phase4/phase4_1/results/phase4_1/test_run/weights/curriculum_weights.weights.h5"
+  },
+  "fixed_hyperparameters": {
+    "curriculum": {
+      "learning_rate": 0.005,
+      "batch_size": 16,
+      "grid_size": 32,
+      "channel_n": 6,
+      "ca_steps_per_sample": [
+        50,
+        60
+      ],
+      "replace_proba": 0.01,
+      "task_loss_w": 0.5,
+      "grid_pool_size": 100,
+      "repeat_input": 1,
+      "torus_boundaries": false,
+      "penalize_overflow": true,
+      "overflow_w": 100.0,
+      "use_hidden_inputs": true,
+      "perturb_io_pos": true,
+      "add_noise": false,
+      "damage": true
+    },
+    "dqn": {
+      "learning_rate_base": 0.005,
+      "learning_rate_schedule_boundaries": [
+        1000,
+        10000
+      ],
+      "learning_rate_schedule_values": [
+        0.005,
+        0.0005,
+        5e-06
+      ],
+      "epsilon_start": 1.0,
+      "epsilon_decay": 0.999,
+      "batch_size": 128,
+      "train_start": 1000,
+      "repeat_input": 2
+    },
+    "test": {
+      "batch_size": 1,
+      "damage": false
+    }
+  },
+  "model_layout": {
+    "input_cells": [
+      [
+        11,
+        26
+      ],
+      [
+        25,
+        20
+      ],
+      [
+        5,
+        20
+      ],
+      [
+        19,
+        6
+      ],
+      [
+        19,
+        26
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        25,
+        12
+      ],
+      [
+        11,
+        6
+      ]
+    ],
+    "output_cells": [
+      [
+        13,
+        16
+      ],
+      [
+        17,
+        16
+      ]
+    ],
+    "input_scale_factors": [
+      2.0,
+      0.25,
+      4.0,
+      0.15
+    ],
+    "output_scale_factor": 0.01
+  }
+}

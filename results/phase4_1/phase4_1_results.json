@@ -1,8 +1,0 @@
-{
-  "mean_score": 213.5107403102837,
-  "std_score": 57.769761098895984,
-  "mean_duration": 239.2,
-  "std_duration": 65.53441843794755,
-  "best_model": "/Users/amrkandil/github_repos/complex-system-modeling/ITI42622-Project/phase4/../results/phase4_1/dqn_checkpoint_replay_350_score_340.6623_359.0_it.weights.h5",
-  "nb_test_episodes": 20
-}

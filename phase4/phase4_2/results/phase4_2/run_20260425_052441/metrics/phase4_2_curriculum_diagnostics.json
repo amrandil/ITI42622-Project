@@ -1,0 +1,16 @@
+{
+  "mode": "local",
+  "eval_samples": 200,
+  "eval_steps": 55,
+  "mean_mae": 0.6436265707015991,
+  "mean_rmse": 0.8200014233589172,
+  "mean_r2": 0.43906175085841903,
+  "mean_error_bias": -0.018839888274669647,
+  "head_gap_mean_abs": 0.01311991736292839,
+  "q_left_mae": 0.6443593502044678,
+  "q_right_mae": 0.6432197093963623,
+  "local_output_mae": 0.02788262441754341,
+  "local_output_rmse": 0.03470941260457039,
+  "local_output_r2": 0.9924604534582651,
+  "non_finite_predictions": false
+}
